@@ -1,0 +1,1 @@
+(echo *.parquet& echo *.pt& echo *.npy& echo *.zip& echo .ipynb_checkpoints/) > .gitignore
