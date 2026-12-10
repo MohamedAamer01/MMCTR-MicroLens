@@ -10,7 +10,7 @@ Projet réalisé dans le cadre du cours du Pr. El Habib Nfaoui (FSDM, Universit�
 | **Métrique** | AUC |
 | **Meilleur modèle** | SASRec + CTR multimodal (Transformer, DIN, DCNv2) + classement listwise |
 | **AUC validation** | **0.847** (référence simple : 0.701) |
-| **AUC test (Codabench)** | ** 0.847** |
+| **AUC test (Codabench)** | **0.847** |
 | **Environnement** | Kaggle, GPU T4, PyTorch |
 
 ---
